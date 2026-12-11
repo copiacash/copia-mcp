@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.copiacash/copia",
+  "title": "Copia",
+  "description": "Ask about your spending and change your Copia budget, with a preview before every change.",
+  "websiteUrl": "https://copiacash.com/help/connect-ai-assistant",
+  "repository": {
+    "url": "https://github.com/copiacash/copia-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.copiacash.com/api/mcp"
+    }
+  ]
+}
