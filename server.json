@@ -4,11 +4,27 @@
   "title": "Copia",
   "description": "Ask about your spending and change your Copia budget, with a preview before every change.",
   "websiteUrl": "https://copiacash.com/help/connect-ai-assistant",
+  "icons": [
+    {
+      "src": "https://copiacash.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    },
+    {
+      "src": "https://copiacash.com/android-chrome-512x512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/copiacash/copia-mcp",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",
