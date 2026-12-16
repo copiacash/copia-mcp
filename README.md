@@ -4,6 +4,8 @@
 
 # Copia MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-copiacash-copia-mcp-a11e50bd/badge.svg)](https://www.tensorblock.co/mcp/servers/github-copiacash-copia-mcp-a11e50bd)
+
 Ask Claude, ChatGPT, Cursor, or any MCP client about your spending, and change your [Copia](https://copiacash.com) budget from the chat. Every change is shown to you as a preview first and only happens after you approve it.
 
 Copia is a zero-based budgeting app with bank sync, receipt scanning, and bill tracking, in English and Spanish. This is a hosted, remote MCP server: there is nothing to install or run.
